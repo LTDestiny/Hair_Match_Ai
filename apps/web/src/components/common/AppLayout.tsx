@@ -1,4 +1,4 @@
-import { Camera, Clock3, Heart, Scissors, UserRound } from "lucide-react";
+import { Camera, Clock3, Heart, ImagePlus, Scissors, UserRound } from "lucide-react";
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/Button";
 import { useTranslation } from "@/hooks/useTranslation";
@@ -10,6 +10,7 @@ import type { MessageKey } from "@hairmatch/shared";
 
 const items = [
   { to: "/app/upload", labelKey: "navAnalyze", icon: Camera },
+  { to: "/app/studio", labelKey: "navStudio", icon: ImagePlus },
   { to: "/app/history", labelKey: "navHistory", icon: Clock3 },
   { to: "/app/bookmarks", labelKey: "navBookmarks", icon: Heart },
   { to: "/app/profile", labelKey: "navProfile", icon: UserRound },
@@ -71,7 +72,7 @@ export function AppLayout() {
       </main>
 
       <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-ink/10 bg-surface md:hidden">
-        <div className="grid grid-cols-4">
+        <div className="grid grid-cols-5">
           {items.map((item) => (
             <NavLink
               key={item.to}

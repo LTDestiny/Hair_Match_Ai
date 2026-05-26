@@ -91,3 +91,15 @@ export interface AnalyzeFaceResponse {
   recommendations: HairstyleRecommendation[];
   processing_time_ms: number;
 }
+
+export type GeneratedBackgroundMode = "keep_original" | "white";
+
+export interface GeneratedHairstyleResult {
+  id: string;
+  sourceImageUrl: string;
+  generatedImageUrl: string;
+  hairstylePrompt: string;
+  backgroundMode: GeneratedBackgroundMode;
+  isMock: boolean;
+  createdAt: string;
+}

@@ -7,6 +7,7 @@ import { AuthPage } from "@/pages/AuthPage";
 import { BookmarksPage } from "@/pages/BookmarksPage";
 import { HairstyleDetailPage } from "@/pages/HairstyleDetailPage";
 import { HistoryPage } from "@/pages/HistoryPage";
+import { HairStudioPage } from "@/pages/HairStudioPage";
 import { LandingPage } from "@/pages/LandingPage";
 import { NotFoundPage } from "@/pages/NotFoundPage";
 import { ProfilePage } from "@/pages/ProfilePage";
@@ -26,6 +27,7 @@ export const router: RouterProviderProps["router"] = createBrowserRouter([
         children: [
           { index: true, element: <Navigate to="/app/upload" replace /> },
           { path: "upload", element: <UploadPage /> },
+          { path: "studio", element: <HairStudioPage /> },
           { path: "results/:analysisId", element: <ResultsPage /> },
           { path: "hairstyle/:slug", element: <HairstyleDetailPage /> },
           { path: "bookmarks", element: <BookmarksPage /> },
