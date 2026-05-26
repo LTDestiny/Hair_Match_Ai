@@ -1,0 +1,20 @@
+{
+  "name": "hairmatch-ai",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.5",
+  "scripts": {
+    "dev": "pnpm --filter @hairmatch/web dev",
+    "build": "pnpm --filter @hairmatch/web build",
+    "preview": "pnpm --filter @hairmatch/web preview",
+    "lint": "pnpm --filter @hairmatch/web lint",
+    "typecheck": "pnpm --filter @hairmatch/web typecheck",
+    "test": "pnpm --filter @hairmatch/web test",
+    "seed:hairstyles": "tsx scripts/seed-hairstyles.ts",
+    "generate:embeddings": "tsx scripts/generate-embeddings.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "HairMatch AI",
+  "short_name": "HairMatch",
+  "description": "Gợi ý kiểu tóc cá nhân hóa bằng AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#141414",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
