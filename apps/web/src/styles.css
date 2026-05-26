@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: 0 0% 8%;
+  --color-paper: 42 100% 97%;
+  --color-surface: 0 0% 100%;
+  --color-clay: 14 39% 51%;
+  --color-mint: 168 45% 34%;
+  --color-saffron: 48 87% 66%;
+  --color-plum: 306 31% 28%;
+  color: hsl(var(--color-ink));
+  background: hsl(var(--color-paper));
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark {
+  --color-ink: 42 100% 96%;
+  --color-paper: 220 18% 9%;
+  --color-surface: 220 15% 14%;
+  --color-clay: 16 65% 62%;
+  --color-mint: 164 48% 56%;
+  --color-saffron: 47 89% 62%;
+  --color-plum: 304 37% 72%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: hsl(var(--color-paper));
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper;
+}
